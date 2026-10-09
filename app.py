@@ -76,6 +76,8 @@ from services.context_service import (
 
 from services.structured_prompt_service import (
 
+import utils.transport
+import utils.session
     build_dynamic_system_prompt,
 
     build_dynamic_user_prompt,
